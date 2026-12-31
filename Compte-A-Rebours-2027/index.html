@@ -31,8 +31,8 @@
 
         function updateTimer() {
             const now = new Date();
-            const year2026 = new Date('January 1, 2026 00:00:00');
-            const diffInMilliseconds = year2026 - now;
+            const year = new Date('January 1, 2027 00:00:00');
+            const diffInMilliseconds = year - now;
             const diffInSeconds = Math.floor(diffInMilliseconds / 1000);
 
             if (diffInSeconds >= 0) {
